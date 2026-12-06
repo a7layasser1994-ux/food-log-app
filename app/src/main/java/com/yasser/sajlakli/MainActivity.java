@@ -12,8 +12,7 @@ import android.webkit.WebViewClient;
 
 public class MainActivity extends Activity {
     private static final int FILE_CHOOSER_REQUEST = 4102;
-    private static final String APP_URL =
-            "https://a7layasser1994-ux.github.io/food-log-app/";
+    private static final String APP_URL = "file:///android_asset/index.html";
 
     private WebView webView;
     private ValueCallback<Uri[]> filePathCallback;
@@ -29,7 +28,7 @@ public class MainActivity extends Activity {
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
         settings.setDatabaseEnabled(true);
-        settings.setAllowFileAccess(false);
+        settings.setAllowFileAccess(true);
         settings.setAllowContentAccess(true);
         settings.setSupportZoom(false);
 
